@@ -1,0 +1,191 @@
+/* Checkout Page Layout */
+.checkout-page {
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Roboto', sans-serif;
+  color: #333;
+}
+
+/* Header */
+.checkout-title {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+/* Order Summary Section */
+.order-summary {
+  background-color: #f7f7f7;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-summary h3 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #555;
+}
+
+.order-total {
+  font-size: 18px;
+  font-weight: 600;
+  text-align: right;
+  color: #222;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+}
+
+/* Edit Address Section */
+.edit-address {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #444;
+}
+
+.edit-address input {
+  cursor: pointer;
+  margin-top: 0;
+}
+
+/* Address Fields */
+.address-fields input {
+  width: 100%;
+  padding: 2px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s ease, background-color 0.3s ease;
+  background-color: #f7f7f7;
+}
+
+.address-fields input:focus {
+  border-color: #007bff;
+  background-color: #fff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+
+/* Payment Methods Section */
+.payment-method {
+  margin-top: 20px;
+}
+
+.payment-method label {
+  font-size: 16px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.payment-method input {
+  margin-right: 10px;
+}
+
+/* Payment Methods - Online */
+.online-payment-info {
+  margin-top: 15px;
+  color: #ff5722;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Place Order Button */
+.place-order-btn {
+  background-color: #ff9900;
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.place-order-btn:hover {
+  background-color: #e68a00;
+  transform: scale(1.02);
+}
+
+.place-order-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Responsive Design for Tablets and Mobiles */
+@media screen and (max-width: 768px) {
+  .checkout-page {
+    padding: 15px;
+  }
+
+  .checkout-title {
+    font-size: 26px;
+  }
+
+  .order-summary {
+    padding: 18px;
+  }
+
+  .order-item {
+    font-size: 14px;
+  }
+
+  .order-total {
+    font-size: 16px;
+  }
+
+  .place-order-btn {
+    font-size: 16px;
+    padding: 14px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .checkout-title {
+    font-size: 24px;
+  }
+
+  .order-summary {
+    padding: 15px;
+  }
+
+  .order-item {
+    font-size: 12px;
+  }
+
+  .order-total {
+    font-size: 14px;
+  }
+
+  .place-order-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .address-fields input {
+    font-size: 14px;
+  }
+}

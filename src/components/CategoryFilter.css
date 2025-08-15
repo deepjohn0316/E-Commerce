@@ -1,0 +1,30 @@
+.categoryFilter {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.categoryButton {
+  background-color: #fff;
+  border: 1.5px solid #2874f0;
+  color: #2874f0;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 100px;
+  text-align: center;
+}
+
+.categoryButton:hover {
+  background-color: #e0eaff;
+}
+
+.categoryButton.selected {
+  background-color: #2874f0;
+  color: white;
+  border-color: #2874f0;
+}
